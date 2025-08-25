@@ -50,10 +50,8 @@ A desktop application that translates a subset of Python code into C code, aimed
 
 ## Author
 
-Rohit Singh  
-Email: rohithitman9876@gmail.com  
-[LinkedIn](https://www.linkedin.com/in/rohit-singh-27b77b263/)  
-[GitHub](https://github.com/ROHITSINGHB)  
+Narendra Singh Bisht 
+Email: bishtn359@gmail.com  
 
 ## License
 
